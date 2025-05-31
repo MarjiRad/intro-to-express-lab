@@ -33,10 +33,6 @@ app.get('/roll/:number', (req, res) => {
     }
 });
 
-app.listen(port, () => {
-    console.log(`server running on http://localhost:${port}`);
-});
-
 
 
 
@@ -59,10 +55,6 @@ app.get('/collectibles/:index', (req, res) => {
   } else {
     res.send("This item is not yet in stock. Check back soon!");
   }
-});
-
-app.listen(port, () => {
-  console.log(`Server running at http://localhost:${port}`);
 });
 
 
@@ -100,8 +92,4 @@ app.get('/shoes', (req, res) => {
     filteredShoes = filteredShoes.filter(shoe => shoe.type === type.toLowerCase());
   }
   res.send(filteredShoes);
-});
-
-app.listen(port, () => {
-  console.log(`Server running at http://localhost:${port}`);
 });
